@@ -177,8 +177,9 @@ class ChangeLogCommand extends Command
     {
         $res = [];
         foreach ($items as $item) {
-            $labels = Hash::extract($item, 'labels.{n}.name');
-            $type = $this->classify((array)$labels);
+            /** @var array<string> $labels */
+            $labels = (array)Hash::extract($item, 'labels.{n}.name');
+            $type = $this->classify($labels);
             $res[$type][] = $item;
         }
 
@@ -188,11 +189,12 @@ class ChangeLogCommand extends Command
     /**
      * Classify PR from its labels
      *
-     * @param array $labels Labels array
+     * @param array<string> $labels Labels array
      * @return string
      */
     protected function classify(array $labels): string
     {
+        /** @var array<string> $data */
         foreach ((array)$this->getConfig('filter') as $name => $data) {
             if (!empty(array_intersect($labels, (array)$data))) {
                 return $name;

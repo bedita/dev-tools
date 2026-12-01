@@ -1,4 +1,4 @@
-# BEdita 4 Developer Tools plugin
+# BEdita Developer Tools plugin
 
 [![Github Actions](https://github.com/bedita/dev-tools/workflows/php/badge.svg)](https://github.com/bedita/dev-tools/actions?query=workflow%3Aphp)
 [![codecov](https://codecov.io/gh/bedita/dev-tools/branch/master/graph/badge.svg)](https://codecov.io/gh/bedita/dev-tools)

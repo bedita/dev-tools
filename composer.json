@@ -23,18 +23,18 @@
     "require": {
         "php": ">=8.3",
         "ext-json": "*",
-        "cakephp/cakephp": "^5.2",
+        "cakephp/cakephp": "^5.4",
         "cakephp/debug_kit": "^5.2"
     },
     "require-dev": {
         "cakephp/bake": "^3.5.0",
         "cakephp/migrations": "^4.8",
         "cakephp/cakephp-codesniffer": "^5.0",
-        "phpstan/phpstan": "^1.10",
+        "phpstan/phpstan": "^2",
         "phpstan/extension-installer": "^1.0",
-        "phpstan/phpstan-deprecation-rules": "^1.0",
+        "phpstan/phpstan-deprecation-rules": "^2",
         "phpunit/phpunit": "^11.5 || ^12.1",
-        "vimeo/psalm": "^6.8"
+        "vimeo/psalm": "^7"
     },
     "autoload": {
         "psr-4": {
